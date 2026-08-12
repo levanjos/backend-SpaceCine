@@ -2,18 +2,18 @@ import java.time.LocalDate;
 
 public class Sessao {
 
-    private  String especificacao_ingresso;
+    private  String especificacaoIngresso;
     private  String sala;
     private  String horario;
     private  String local;
     private LocalDate data;
-    private  String tipo_sessao;
+    private  String tipoSessao;
 
-    public String getEspecificacao_ingresso() {
-        return especificacao_ingresso;
+    public String getEspecificacaoIngresso() {
+        return especificacaoIngresso;
     }
-    public void setEspecificacao_ingresso(String especificacao_ingresso) {
-        this.especificacao_ingresso = especificacao_ingresso;
+    public void setEspecificacaoIngresso(String especificacaoIngresso) {
+        this.especificacaoIngresso = especificacaoIngresso;
     }
 
     public String getSala() {
@@ -44,19 +44,19 @@ public class Sessao {
         this.data = data;
     }
 
-    public String getTipo_sessao() {
-        return tipo_sessao;
+    public String getTipoSessao() {
+        return tipoSessao;
     }
-    public void setTipo_sessao(String tipo_sessao) {
-        this.tipo_sessao = tipo_sessao;
+    public void setTipoSessao(String tipoSessao) {
+        this.tipoSessao = tipoSessao;
     }
 
-    public Sessao(String especificacao_ingresso, String sala, String horario, String local, LocalDate data, String tipo_sessao) {
-        this.especificacao_ingresso = especificacao_ingresso;
+    public Sessao(String especificacao_ingresso, String sala, String horario, String local, LocalDate data, String tipoSessao) {
+        this.especificacaoIngresso = especificacao_ingresso;
         this.sala = sala;
         this.horario = horario;
         this.local = local;
         this.data = data;
-        this.tipo_sessao = tipo_sessao;
+        this.tipoSessao = tipoSessao;
     }
 }

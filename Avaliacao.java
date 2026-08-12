@@ -5,7 +5,7 @@ public class Avaliacao {
     public String usuario;
     public String estrelas;
     public String resenha;
-    public LocalDate dt_resenha;
+    public LocalDate dtResenha;
 
     public String getUsuario() {
         return usuario;
@@ -28,17 +28,17 @@ public class Avaliacao {
         this.resenha = resenha;
     }
 
-    public LocalDate getDt_resenha() {
-        return dt_resenha;
+    public LocalDate getDtResenha() {
+        return dtResenha;
     }
-    public void setDt_resenha(LocalDate dt_resenha) {
-        this.dt_resenha = dt_resenha;
+    public void setDtResenha(LocalDate dt_resenha) {
+        this.dtResenha = dt_resenha;
     }
 
-    public Avaliacao(String usuario, String estrelas, String resenha, LocalDate dt_resenha) {
+    public Avaliacao(String usuario, String estrelas, String resenha, LocalDate dtResenha) {
         this.usuario = usuario;
         this.estrelas = estrelas;
         this.resenha = resenha;
-        this.dt_resenha = dt_resenha;
+        this.dtResenha = dtResenha;
     }
 }

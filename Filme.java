@@ -9,7 +9,7 @@ public class Filme {
     private double duracao;
     private String idioma;
     private String sinopse;
-    private LocalDate dt_estreia;
+    private LocalDate dtEstreia;
 
     public int getId(){
         return id;
@@ -60,11 +60,11 @@ public class Filme {
         this.sinopse = sinopse;
     }
 
-    public LocalDate getDt_estreia(){
-        return dt_estreia;
+    public LocalDate getDtEstreia(){
+        return dtEstreia;
     }
-    public void setDt_estreia(LocalDate dt_estreia){
-        this.dt_estreia = dt_estreia;
+    public void setDtEstreia(LocalDate dtEstreia){
+        this.dtEstreia = dtEstreia;
     }
 
 
@@ -73,13 +73,13 @@ public class Filme {
     }
 
     //CONSTRUTOR COM ARGUMENTOS
-    public Filme(int id, String nome, GeneroFilme generoFilme, double duracao, String idoma, String sinopse, LocalDate dt_estreia) {
+    public Filme(int id, String nome, GeneroFilme generoFilme, double duracao, String idoma, String sinopse, LocalDate dtEstreia) {
         this.id = id;
         this.nome = nome;
         this.generoFilme = generoFilme;
         this.duracao = duracao;
         this.idioma = idoma;
         this.sinopse = sinopse;
-        this.dt_estreia = dt_estreia;
+        this.dtEstreia = dtEstreia;
     }
 }

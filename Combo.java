@@ -1,7 +1,7 @@
 public class Combo {
 
     private float preco;
-    private String tipo_combo;
+    private String tipoCombo;
     private String brinde;
 
     public float getPreco() {
@@ -11,11 +11,11 @@ public class Combo {
         this.preco = preco;
     }
 
-    public String getTipo_combo() {
-        return tipo_combo;
+    public String getTipoCombo() {
+        return tipoCombo;
     }
-    public void setTipo_combo(String tipo_combo) {
-        this.tipo_combo = tipo_combo;
+    public void setTipoCombo(String tipoCombo) {
+        this.tipoCombo = tipoCombo;
     }
 
     public String getBrinde() {
@@ -25,9 +25,9 @@ public class Combo {
         this.brinde = brinde;
     }
 
-    public Combo(float preco, String tipo_combo, String brinde) {
+    public Combo(float preco, String tipoCombo, String brinde) {
         this.preco = preco;
-        this.tipo_combo = tipo_combo;
+        this.tipoCombo = tipoCombo;
         this.brinde = brinde;
     }
 }
