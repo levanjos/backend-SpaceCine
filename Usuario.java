@@ -4,16 +4,16 @@ import java.time.LocalDate;
 
 public class Usuario {
 
-    public int id;
-    public String nome;
-    public String cpf;
-    public Genero genero;
-    public String nomeSocial;
-    public LocalDate dtNasc;
-    public String email;
-    public String tefefone;
-    public String cep;
-    public String senha;
+    private int id;
+    private String nome;
+    private String cpf;
+    private Genero genero;
+    private String nomeSocial;
+    private LocalDate dtNasc;
+    private String email;
+    private String tefefone;
+    private String cep;
+    private String senha;
 
     public int getId() {
         return id;

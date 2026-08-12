@@ -1,8 +1,8 @@
 public class Combo {
 
-    public float preco;
-    public String tipo_combo;
-    public String brinde;
+    private float preco;
+    private String tipo_combo;
+    private String brinde;
 
     public float getPreco() {
         return preco;

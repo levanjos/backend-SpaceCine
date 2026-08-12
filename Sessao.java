@@ -2,12 +2,12 @@ import java.time.LocalDate;
 
 public class Sessao {
 
-    public  String especificacao_ingresso;
-    public  String sala;
-    public  String horario;
-    public  String local;
-    public LocalDate data;
-    public  String tipo_sessao;
+    private  String especificacao_ingresso;
+    private  String sala;
+    private  String horario;
+    private  String local;
+    private LocalDate data;
+    private  String tipo_sessao;
 
     public String getEspecificacao_ingresso() {
         return especificacao_ingresso;
